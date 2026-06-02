@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arla Mitrushi — QA Tester & UI/UX Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Nunito:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <nav class="nav" id="topNav">
+    <a href="#hero" class="nav__logo">AM<span>.</span></a>
+
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about">Rreth meje</a></li>
+      <li><a href="#skills">Aftësi</a></li>
+      <li><a href="#education">Edukimi</a></li>
+      <li><a href="#projects">Projektet</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="hero" id="hero">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+
+    <div class="hero__inner">
+      <h1 class="hero__name">Arla<br><em>Mitrushi</em></h1>
+      <p class="hero__role">QA Tester &amp; UI/UX Designer</p>
+      <div class="hero__btns">
+        <a href="#projects" class="btn btn--pink">Shiko projektet</a>
+        <a href="#contact" class="btn btn--outline">Na kontakto</a>
+      </div>
+    </div>
+
+    <div class="hero__avatar">
+      <div class="hero__avatar-ring"></div>
+      <div class="hero__avatar-circle">
+        <span>A</span>
+      </div>
+      <div class="hero__avatar-badge">✨ Open to work</div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="pill">01 / Rreth meje</span>
+          <h2 class="section__title">Kush jam <em>unë?</em></h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__card about__card--bio">
+            <p>Jam <strong>Arla Mitrushi</strong>, 23 vjeç, me pasion për krijimin e produkteve dixhitale që njerëzit i duan. Punoj si <strong>QA Tester.</strong></p>
+            <p>Besoj se një detaj i vogël bën ndryshimin të madh. Qëllimi im është të krijoj produkte që duken mirë kanë funksion perfekt.</p>
+            <div class="about__chips">
+              <span>🎨 UI/UX Design</span>
+              <span>🔍 Quality Assurance</span>
+              <span>📱 Figma</span>
+              <span>🧪 Test Cases</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section__header">
+          <span class="pill pill--blue">02 / Aftësi</span>
+          <h2 class="section__title">Me çfarë <em>punoj</em></h2>
+        </div>
+        <div class="skills__grid">
+
+          <div class="skill-card skill-card--pink">
+            <div class="skill-card__icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Figma</span>
+                <div class="bar"><div class="bar__fill" style="--pct:92%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Wireframing</span>
+                <div class="bar"><div class="bar__fill" style="--pct:88%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Prototyping</span>
+                <div class="bar"><div class="bar__fill" style="--pct:85%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">User Research</span>
+                <div class="bar"><div class="bar__fill" style="--pct:78%"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card skill-card--blue">
+            <div class="skill-card__icon">🔍</div>
+            <h3>Quality Assurance</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Manual Testing</span>
+                <div class="bar"><div class="bar__fill" style="--pct:90%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Test Case Writing</span>
+                <div class="bar"><div class="bar__fill" style="--pct:87%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Bug Reporting</span>
+                <div class="bar"><div class="bar__fill" style="--pct:93%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Selenium (basics)</span>
+                <div class="bar"><div class="bar__fill" style="--pct:55%"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card skill-card--lavender">
+            <div class="skill-card__icon">💻</div>
+            <h3>Web & Tools</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">HTML &amp; CSS</span>
+                <div class="bar"><div class="bar__fill" style="--pct:80%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Jira / Trello</span>
+                <div class="bar"><div class="bar__fill" style="--pct:88%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Notion</span>
+                <div class="bar"><div class="bar__fill" style="--pct:95%"></div></div>
+              </li>
+              <li>
+                <span class="skill-name">Postman</span>
+                <div class="bar"><div class="bar__fill" style="--pct:65%"></div></div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="tags">
+          <span>Accessibility</span><span>WCAG</span><span>Agile / Scrum</span>
+          <span>Usability Testing</span><span>Adobe XD</span><span>Canva</span>
+          <span>Regression Testing</span><span>Design Systems</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section__header">
+          <span class="pill pill--pink">03 / Edukimi</span>
+          <h2 class="section__title">Rruga ime <em>akademike</em></h2>
+        </div>
+        <div class="timeline">
+
+          <div class="timeline__item reveal">
+            <div class="timeline__bubble">🎓</div>
+            <div class="timeline__card">
+              <span class="timeline__date">2021 — 2024</span>
+              <h3>Bachelor në Computer Engineering</h3>
+              <p class="timeline__place">Epoka University</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__bubble">📐</div>
+            <div class="timeline__card">
+              <span class="timeline__date">2024-2026</span>
+              <h3>Master Shkencor në Inxhinieri Informatike, me profil Software Engineering</h3>
+              <p class="timeline__place">Universiteti Europian i Tiranës</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__bubble">🧪</div>
+            <div class="timeline__card">
+              <span class="timeline__date">2026</span>
+              <h3>Software Testing Fundamentals</h3>
+              <p class="timeline__place">ISTQB Foundation Level</p>
+              <p>Çertifikim ndërkombëtar në testimin e softuerit — terminologji, teknika dhe procese standarde.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section__header">
+          <span class="pill pill--blue">04 / Projektet</span>
+          <h2 class="section__title">Punë e <em>zgjedhur</em></h2>
+        </div>
+        <div class="projects__grid">
+
+          <article class="project-card project-card--featured reveal">
+            <div class="project-card__label">⭐ Featured</div>
+            <div class="project-card__top">
+              <span class="project-card__emoji">🛍️</span>
+              <h3>BloomShop — E-Commerce Redesign</h3>
+            </div>
+            <p>Ridesign i plotë i një platforme tregtie online. Kreu hulumtim me përdorues, krijoi wireframes dhe prototipa me Figma, dhe dorëzoi design system të plotë.</p>
+            <div class="project-card__tech">
+              <span>Figma</span><span>UX Research</span><span>Prototyping</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--pink">Shiko Projektin →</a>
+              <a href="#" class="btn btn--sm btn--ghost">Case Study</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__emoji">📱</span>
+              <h3>FitTrack — App Mobile</h3>
+            </div>
+            <p>Testim manual i plotë i një aplikacioni fitness. Shkrova 120+ test cases, gjeta 45 bug-e, dhe dokumentova gjithçka në Jira me severity dhe priority të sakta.</p>
+            <div class="project-card__tech">
+              <span>Manual Testing</span><span>Jira</span><span>Bug Reports</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--pink">Shiko Projektin →</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__emoji">🌿</span>
+              <h3>GreenLife — Dashboard UI</h3>
+            </div>
+            <p>Dizajn i dashboard-it për një startup mjedësor. Fokus te aksesueshmëria WCAG 2.1 dhe një paletë e qëndrueshme ngjyrash e natyrës.</p>
+            <div class="project-card__tech">
+              <span>Figma</span><span>WCAG</span><span>Design System</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--pink">Shiko Projektin →</a>
+              <a href="#" class="btn btn--sm btn--ghost">Figma Link</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__emoji">🏨</span>
+              <h3>StayEasy — Booking Platform QA</h3>
+            </div>
+            <p>Testim end-to-end i një platforme rezervimesh hotelerie. API testing me Postman, regression testing dhe raportim javor i defekteve.</p>
+            <div class="project-card__tech">
+              <span>Postman</span><span>API Testing</span><span>Regression</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--pink">Shiko Projektin →</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="pill pill--pink">05 / Kontakt</span>
+          <h2 class="section__title">Le të <em>flasim</em> ✉️</h2>
+        </div>
+        <div class="contact__grid">
+
+          <div class="contact__left">
+            <p>Jam e hapur për mundësi të reja, qoftë bashkëpunim, punë freelance apo thjesht një bisedë rreth dizajnit dhe testimit. Mos hezitoni të shkruani!</p>
+            <div class="contact__links">
+              <a href="mailto:arla.mitrushi@email.com" class="contact__chip">
+                <span>📧</span> arlamitrushi010@gmail.com
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact__chip">
+                <span>💼</span> linkedin.com/in/arlamitrushi
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="contact__chip">
+                <span>🐙</span> github.com/arlamitrushi
+              </a>
+              <a href="https://figma.com" target="_blank" rel="noopener" class="contact__chip">
+                <span>🎨</span> figma.com/@arlamitrushi
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="cname">Emri</label>
+                <input type="text" id="cname" name="name" placeholder="Emri juaj" required />
+              </div>
+              <div class="form__group">
+                <label for="cemail">Email</label>
+                <input type="email" id="cemail" name="email" placeholder="email@juaj.com" required />
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="csubject">Subjekti</label>
+              <input type="text" id="csubject" name="subject" placeholder="Tema e mesazhit" />
+            </div>
+            <div class="form__group">
+              <label for="cmsg">Mesazhi</label>
+              <textarea id="cmsg" name="message" rows="5" placeholder="Shkruani mesazhin tuaj këtu…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--pink btn--full">Dërgo Mesazhin 💌</button>
+            <p class="form__note">* Formë demonstruese — pa backend. Kontaktoni direkt me email.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Bërë me 💕 nga <strong>Arla Mitrushi</strong> © 2025</p>
+      <a href="#hero" class="footer__top">↑ Kthehu lart</a>
+    </div>
+  </footer>
+
+  <script>
+    // Custom cursor
+    const cursor = document.getElementById('cursor');
+    document.addEventListener('mousemove', e => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.querySelectorAll('a, button').forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('cursor--big'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('cursor--big'));
+    });
+
+    // Nav scroll
+    const nav = document.getElementById('topNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 50);
+    });
+
+    // Mobile burger
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('navLinks');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        burger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('in-view');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.section, .reveal, .timeline__item').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // Skill bars
+    const barObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.bar__fill').forEach(b => {
+            b.style.width = getComputedStyle(b).getPropertyValue('--pct') || b.style.getPropertyValue('--pct');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skill-card').forEach(el => barObserver.observe(el));
+
+    // Form submit
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type=submit]');
+      btn.textContent = '✅ Faleminderit! Do të të kontaktoj së shpejti 💕';
+      btn.disabled = true;
+      btn.style.background = 'var(--mint)';
+      btn.style.color = '#2d6a4f';
+    });
+  </script>
+
+</body>
+</html>
